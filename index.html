@@ -4,17 +4,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Thimothi Paul James | Engineering Portfolio</title>
-<meta name="description" content="Personal portfolio of Thimothi Paul James - Mechanical Engineering, Innovation and Technology.">
+
+<title>Thimothi Paul James | Engineering & Innovation</title>
+
+<meta name="description" content="Thimothi Paul James, Mechanical Engineering student exploring engineering innovation, leadership, intelligent systems and sustainable technology.">
+
+<meta name="theme-color" content="#FFFFFF">
 
 <style>
 :root {
   --bg: #FFFFFF;
   --card: #F7F8FA;
-  --blue: #D7193F;
-  --cyan: #D4AF37;
-  --white: #171717;
+  --red: #D7193F;
+  --red-dark: #A3132F;
+  --gold: #D4AF37;
+  --cyan: #00CFFF;
+  --text: #171717;
   --muted: #555B66;
+  --border: #E5E5E5;
 }
 
 * {
@@ -26,9 +33,9 @@
 
 body {
   background: var(--bg);
-  color: var(--white);
+  color: var(--text);
   font-family: 'Segoe UI', Arial, sans-serif;
-  line-height: 1.6;
+  line-height: 1.7;
   overflow-x: hidden;
 }
 
@@ -37,9 +44,9 @@ body::before {
   position: fixed;
   inset: 0;
   background:
-    radial-gradient(circle at 80% 20%,
-    rgba(212,175,55,.08), transparent 35%),
-    radial-gradient(circle at 10% 70%,
+    radial-gradient(circle at 85% 15%,
+    rgba(212,175,55,.09), transparent 35%),
+    radial-gradient(circle at 5% 65%,
     rgba(215,25,63,.05), transparent 30%);
   pointer-events: none;
   z-index: -1;
@@ -50,9 +57,9 @@ header {
   top: 0;
   z-index: 100;
   padding: 18px 7%;
-  background: rgba(255,255,255,.92);
+  background: rgba(255,255,255,.94);
   backdrop-filter: blur(15px);
-  border-bottom: 1px solid #E5E5E5;
+  border-bottom: 1px solid var(--border);
 }
 
 nav {
@@ -63,10 +70,14 @@ nav {
 }
 
 .logo {
-  font-size: 20px;
-  font-weight: 800;
-  color: var(--blue);
-  letter-spacing: 1px;
+  font-size: 22px;
+  font-weight: 900;
+  color: var(--red);
+  letter-spacing: 2px;
+}
+
+.logo span {
+  color: var(--gold);
 }
 
 nav ul {
@@ -83,7 +94,7 @@ nav a {
 }
 
 nav a:hover {
-  color: var(--blue);
+  color: var(--red);
 }
 
 .hero {
@@ -92,39 +103,59 @@ nav a:hover {
   flex-direction: column;
   justify-content: center;
   padding: 80px 7%;
+  position: relative;
 }
 
 .tag {
-  color: var(--blue);
+  color: var(--red);
   letter-spacing: 3px;
   font-size: 12px;
   text-transform: uppercase;
-  margin-bottom: 20px;
+  font-weight: 700;
+  margin-bottom: 22px;
 }
 
 .hero h1 {
-  font-size: clamp(38px, 8vw, 78px);
-  line-height: 1.1;
-  font-weight: 800;
-  max-width: 850px;
+  font-size: clamp(42px, 8vw, 82px);
+  line-height: 1.12;
+  font-weight: 900;
+  max-width: 950px;
+  letter-spacing: -2px;
 }
 
 .hero h1 span {
-  color: var(--blue);
-  text-shadow: 0 0 20px rgba(215,25,63,.15);
+  color: var(--red);
+  text-shadow: 0 0 20px rgba(215,25,63,.12);
 }
 
 .hero p {
   color: var(--muted);
-  max-width: 600px;
-  margin: 25px 0;
+  max-width: 650px;
+  margin: 28px 0;
   font-size: 17px;
+}
+
+.slogan {
+  display: inline-block;
+  margin: 10px 0 30px;
+  color: var(--gold);
+  font-size: clamp(19px, 3vw, 27px);
+  font-weight: 900;
+  letter-spacing: 4px;
+}
+
+.hero-line {
+  width: 90px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--red), var(--gold));
+  margin-bottom: 25px;
+  border-radius: 5px;
 }
 
 .btn {
   display: inline-block;
   padding: 13px 25px;
-  background: linear-gradient(90deg, #D7193F, #B8860B);
+  background: linear-gradient(90deg, var(--red), #B8860B);
   color: #FFFFFF;
   text-decoration: none;
   font-weight: 700;
@@ -134,26 +165,58 @@ nav a:hover {
 
 .btn:hover {
   transform: translateY(-4px);
-  box-shadow: 0 0 25px rgba(215,25,63,.2);
+  box-shadow: 0 8px 25px rgba(215,25,63,.2);
+}
+
+.btn-outline {
+  display: inline-block;
+  padding: 12px 24px;
+  margin-left: 12px;
+  border: 1px solid var(--gold);
+  color: var(--text);
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 700;
+  transition: .3s;
+}
+
+.btn-outline:hover {
+  background: #FFF8E5;
+  transform: translateY(-3px);
 }
 
 section {
   padding: 85px 7%;
 }
 
+.section-tag {
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
 .section-title {
-  font-size: 32px;
+  font-size: clamp(28px, 5vw, 38px);
   margin-bottom: 35px;
+  line-height: 1.3;
 }
 
 .section-title span {
-  color: var(--blue);
+  color: var(--red);
 }
 
 .about-text {
-  max-width: 750px;
+  max-width: 800px;
   color: var(--muted);
   font-size: 17px;
+}
+
+.highlight {
+  color: var(--red-dark);
+  font-weight: 700;
 }
 
 .grid {
@@ -163,7 +226,7 @@ section {
 }
 
 .card {
-  background: linear-gradient(145deg, #FFFFFF, #F5F5F5);
+  background: linear-gradient(145deg, #FFFFFF, #F7F8FA);
   border: 1px solid #E2D5B2;
   padding: 28px;
   border-radius: 12px;
@@ -171,19 +234,40 @@ section {
 }
 
 .card:hover {
-  transform: translateY(-8px);
-  border-color: var(--cyan);
-  box-shadow: 0 0 25px rgba(212,175,55,.15);
+  transform: translateY(-7px);
+  border-color: var(--gold);
+  box-shadow: 0 12px 30px rgba(212,175,55,.14);
 }
 
 .card h3 {
-  color: var(--blue);
+  color: var(--red);
   margin-bottom: 12px;
+  font-size: 20px;
 }
 
 .card p {
   color: var(--muted);
   font-size: 14px;
+}
+
+.project-number {
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.status {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 5px 10px;
+  font-size: 11px;
+  border: 1px solid #D4AF37;
+  border-radius: 4px;
+  color: var(--red-dark);
+  font-weight: 700;
+  letter-spacing: 1px;
 }
 
 .skills {
@@ -194,19 +278,29 @@ section {
 
 .skill {
   padding: 10px 18px;
-  border: 1px solid #D4AF37;
+  border: 1px solid var(--gold);
   background: #FFFFFF;
   border-radius: 5px;
-  color: #A3132F;
+  color: var(--red-dark);
   font-size: 14px;
+  transition: .3s;
+}
+
+.skill:hover {
+  background: #FFF8E5;
+  transform: translateY(-3px);
+}
+
+.journey-card {
+  border-left: 3px solid var(--gold);
 }
 
 .contact-box {
   background: linear-gradient(135deg, #FFFFFF, #F7F5EF);
-  border: 1px solid #D4AF37;
+  border: 1px solid var(--gold);
   padding: 35px;
   border-radius: 12px;
-  max-width: 700px;
+  max-width: 750px;
 }
 
 .contact-box p {
@@ -214,16 +308,28 @@ section {
   margin-bottom: 25px;
 }
 
+.contact-box a {
+  margin-top: 5px;
+}
+
 footer {
-  padding: 25px 7%;
+  padding: 30px 7%;
   text-align: center;
-  border-top: 1px solid #E5E5E5;
+  border-top: 1px solid var(--border);
   color: var(--muted);
   font-size: 13px;
 }
 
 footer span {
-  color: var(--blue);
+  color: var(--red);
+  font-weight: 700;
+}
+
+.footer-slogan {
+  color: var(--gold);
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin-top: 8px;
 }
 
 .reveal {
@@ -237,21 +343,28 @@ footer span {
   transform: translateY(0);
 }
 
-@media(max-width:600px) {
+@media(max-width:700px) {
   header {
     padding: 15px 5%;
   }
 
-  nav ul {
+  nav {
+    flex-direction: column;
     gap: 12px;
   }
 
+  nav ul {
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
   nav a {
-    font-size: 11px;
+    font-size: 12px;
   }
 
   .logo {
-    font-size: 15px;
+    font-size: 20px;
   }
 
   .hero {
@@ -259,27 +372,56 @@ footer span {
     padding: 65px 6%;
   }
 
+  .hero h1 {
+    letter-spacing: -1px;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .slogan {
+    letter-spacing: 2px;
+  }
+
   section {
     padding: 65px 6%;
   }
 
-  .section-title {
-    font-size: 27px;
+  .contact-box {
+    padding: 25px;
+  }
+
+  .btn-outline {
+    margin-left: 0;
+    margin-top: 15px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
   }
 }
 </style>
-
 </head>
 
 <body>
 
 <header>
 <nav>
-  <div class="logo">TPJ<span style="color:white">.</span></div>
+  <div class="logo">TPJ<span>.</span></div>
   <ul>
     <li><a href="#about">About</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="#projects">Projects</a></li>
+    <li><a href="#journey">Journey</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
 </nav>
@@ -288,129 +430,271 @@ footer span {
 <main>
 
 <div class="hero">
-  <div class="tag">Mechanical Engineering · Innovation · Technology</div>
-  <h1>Engineering the<br> <span>Future.</span></h1>
+
+  <div class="tag">
+    Mechanical Engineering · Innovation · Leadership
+  </div>
+
+  <div class="hero-line"></div>
+
+  <h1>Innovate.<br><span>Build. Lead.</span></h1>
+
   <p>
-    I'm Thimothi Paul James — an aspiring engineer passionate
-    about mechanical design, intelligent systems, and building
-    innovative solutions to real-world problems.
+    I'm Thimothi Paul James — a third-year Mechanical
+    Engineering student driven by innovation, engineering
+    excellence, and leadership. I believe in transforming
+    ideas into meaningful solutions through technical
+    learning, teamwork, and purposeful action.
   </p>
+
+  <div class="slogan">
+    INNOVATE. BUILD. LEAD.
+  </div>
+
   <div>
     <a href="#projects" class="btn">Explore My Projects ↗</a>
+    <a href="#about" class="btn-outline">Discover My Journey ↓</a>
   </div>
+
 </div>
 
 <section id="about" class="reveal">
-  <h2 class="section-title">About <span>Me</span></h2>
+
+  <div class="section-tag">Who I Am</div>
+
+  <h2 class="section-title">
+    About <span>Me</span>
+  </h2>
+
   <p class="about-text">
-    A mechanical engineering student exploring the intersection
-    of engineering, automation, and innovation. I enjoy transforming
-    ideas into practical solutions through design, experimentation,
-    teamwork, and continuous learning.
+    I am a third-year Mechanical Engineering student
+    interested in the intersection of mechanical systems,
+    innovation, automation, and technology.
+
     <br><br>
-    My ambition is to develop technologies that make a meaningful
-    impact on industries, society, and the future.
+
+    My engineering journey includes involvement in student
+    engineering projects, exploring sustainable technology
+    concepts, and learning through multidisciplinary
+    collaboration.
+
+    <br><br>
+
+    I value <span class="highlight">initiative, teamwork,
+    continuous learning, and purposeful leadership</span>.
+    My ambition is to turn ideas into practical engineering
+    solutions that create meaningful impact for industry
+    and society.
   </p>
+
 </section>
 
 <section id="skills" class="reveal">
-  <h2 class="section-title">Technical <span>Skills</span></h2>
+
+  <div class="section-tag">Technical Interests</div>
+
+  <h2 class="section-title">
+    Engineering <span>Skills & Interests</span>
+  </h2>
+
+  <p class="about-text">
+    Areas of engineering learning, project exposure,
+    and technical interest. Individual proficiency
+    levels will be added as they are verified.
+  </p>
+
+  <br>
+
   <div class="skills">
-    <div class="skill">Mechanical Design</div>
-    <div class="skill">CAD Modelling</div>
-    <div class="skill">FEA / ANSYS</div>
-    <div class="skill">Prototyping</div>
-    <div class="skill">Automation</div>
-    <div class="skill">IoT Systems</div>
+    <div class="skill">Mechanical Engineering</div>
+    <div class="skill">CAD & Mechanical Design</div>
     <div class="skill">Engineering Analysis</div>
+    <div class="skill">ANSYS / FEA Learning</div>
+    <div class="skill">Prototyping & Fabrication</div>
+    <div class="skill">Automation Systems</div>
+    <div class="skill">Arduino & Sensors</div>
+    <div class="skill">IoT Concepts</div>
     <div class="skill">Problem Solving</div>
+    <div class="skill">Multidisciplinary Teamwork</div>
   </div>
+
 </section>
 
 <section id="projects" class="reveal">
-  <h2 class="section-title">Featured <span>Projects</span></h2>
+
+  <div class="section-tag">Selected Work</div>
+
+  <h2 class="section-title">
+    Engineering <span>Projects</span>
+  </h2>
 
   <div class="grid">
 
     <div class="card">
-      <h3>01 / Go-Kart Engineering</h3>
+
+      <div class="project-number">PROJECT 01 / TEAM ENGINEERING</div>
+
+      <h3>Student Go-Kart Engineering</h3>
+
       <p>
-        Engineering a student go-kart through mechanical design,
-        chassis development, component integration, analysis,
-        fabrication, and teamwork.
+        A multidisciplinary student engineering project
+        involving vehicle design, engineering analysis,
+        component selection, fabrication, and system
+        integration.
+
+        <br><br>
+
+        My involvement in the Sowdambikaa V5 team has
+        provided exposure to collaborative engineering
+        and the development of a practical vehicle project.
       </p>
+
+      <div class="status">TEAM PROJECT</div>
+
     </div>
 
     <div class="card">
-      <h3>02 / Smart Sorting Bin</h3>
+
+      <div class="project-number">PROJECT 02 / SUSTAINABILITY</div>
+
+      <h3>Smart Sorting Bin</h3>
+
       <p>
-        An automated waste segregation concept integrating
-        sensors, microcontroller-based control, mechanical
-        routing, and microbial fuel cell energy recovery.
+        An automated waste segregation concept exploring
+        sensor-based waste detection, Arduino control,
+        motor-driven mechanical routing, and separate
+        metal, wet, and dry waste compartments.
+
+        <br><br>
+
+        The concept also explores microbial fuel cell
+        integration for potential energy recovery.
       </p>
+
+      <div class="status">INNOVATION CONCEPT</div>
+
     </div>
 
     <div class="card">
-      <h3>03 / IoT Alert System</h3>
+
+      <div class="project-number">PROJECT 03 / SMART SYSTEMS</div>
+
+      <h3>IoT Intrusion Alert System</h3>
+
       <p>
-        An IoT-based intrusion alert system designed to
-        detect unauthorized activity and provide an intelligent
-        security alert solution.
+        An IoT-based security system concept focused
+        on detecting unauthorized activity and
+        generating alerts.
+
+        <br><br>
+
+        The project explores the application of
+        connected sensors and intelligent monitoring
+        for security and awareness.
       </p>
+
+      <div class="status">PROJECT CONCEPT</div>
+
     </div>
 
   </div>
+
 </section>
 
-<section id="experience" class="reveal">
-  <h2 class="section-title">Engineering <span>Journey</span></h2>
+<section id="journey" class="reveal">
+
+  <div class="section-tag">Growth & Development</div>
+
+  <h2 class="section-title">
+    My Engineering <span>Journey</span>
+  </h2>
+
   <div class="grid">
-    <div class="card">
-      <h3>Engineering Student</h3>
+
+    <div class="card journey-card">
+
+      <h3>Engineering Education</h3>
+
       <p>
-        Building technical knowledge through academic learning,
-        practical projects, and engineering experimentation.
+        Developing a foundation in Mechanical Engineering
+        through academic study, technical exploration,
+        and continuous learning.
       </p>
+
     </div>
 
-    <div class="card">
-      <h3>Project & Team Experience</h3>
+    <div class="card journey-card">
+
+      <h3>Multidisciplinary Projects</h3>
+
       <p>
-        Collaborating across engineering disciplines in
-        design, analysis, procurement, and fabrication.
+        Learning through student engineering projects,
+        teamwork, collaboration, and exposure to
+        different engineering disciplines.
       </p>
+
     </div>
 
-    <div class="card">
-      <h3>Innovation & Research</h3>
+    <div class="card journey-card">
+
+      <h3>Innovation & Leadership</h3>
+
       <p>
-        Exploring technology-driven solutions for sustainability,
-        automation, and real-world engineering challenges.
+        Building the mindset to take initiative,
+        collaborate effectively, approach challenges
+        creatively, and contribute to meaningful
+        engineering outcomes.
       </p>
+
     </div>
+
   </div>
+
 </section>
 
 <section id="contact" class="reveal">
-  <h2 class="section-title">Let's Build the <span>Future</span></h2>
+
+  <div class="section-tag">Let's Connect</div>
+
+  <h2 class="section-title">
+    Let's Build the <span>Future</span>
+  </h2>
 
   <div class="contact-box">
+
     <p>
-      Open to engineering collaborations, innovative projects,
-      learning opportunities, and meaningful connections.
+      Open to engineering collaborations, student
+      innovation projects, learning opportunities,
+      and meaningful professional connections.
+
+      <br><br>
+
+      Feel free to connect and explore opportunities
+      to innovate, build, and lead together.
     </p>
 
     <a href="mailto:YOUR_EMAIL@gmail.com" class="btn">
       Contact Me ↗
     </a>
+
   </div>
+
 </section>
 
 </main>
 
 <footer>
-  Designed & Built by <span>Thimothi Paul James</span> ·
-  <span>Engineering the Future</span>
+
+  Designed & Built by <span>Thimothi Paul James</span>
+
+  <div class="footer-slogan">
+    INNOVATE. BUILD. LEAD.
+  </div>
+
+  <div>
+    Mechanical Engineering · Innovation · Leadership
+  </div>
+
 </footer>
 
 <script>
