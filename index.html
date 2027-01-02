@@ -7,7 +7,7 @@
 
 <title>Thimothi Paul James | Engineering & Innovation</title>
 
-<meta name="description" content="Thimothi Paul James, Mechanical Engineering student exploring engineering innovation, leadership, intelligent systems and sustainable technology.">
+<meta name="description" content="Thimothi Paul James, Mechanical Engineering student, student leader and named applicant of a registered industrial design.">
 
 <meta name="theme-color" content="#FFFFFF">
 
@@ -320,6 +320,90 @@ section {
   border-left: 3px solid var(--gold);
 }
 
+/* REGISTERED DESIGN SECTION */
+
+.design-card {
+  max-width: 850px;
+  border: 1px solid var(--gold);
+  border-left: 5px solid var(--gold);
+  padding: 35px;
+  background: linear-gradient(135deg, #FFFFFF, #FBF9F1);
+}
+
+.design-authority {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.design-authority-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #FFF8E5;
+  color: var(--red-dark);
+  border: 1px solid var(--gold);
+  font-size: 20px;
+}
+
+.design-authority-text {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.design-card h3 {
+  font-size: 25px;
+  color: var(--red-dark);
+  margin-bottom: 12px;
+}
+
+.design-card .design-description {
+  color: var(--muted);
+  font-size: 15px;
+  margin-bottom: 22px;
+}
+
+.design-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.design-detail {
+  padding: 13px;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+}
+
+.design-detail small {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 4px;
+}
+
+.design-detail strong {
+  color: var(--text);
+  font-size: 14px;
+}
+
+.design-note {
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 12px;
+}
+
 .contact-box {
   background: linear-gradient(135deg, #FFFFFF, #F7F5EF);
   border: 1px solid var(--gold);
@@ -431,6 +515,14 @@ footer span {
     padding: 25px;
   }
 
+  .design-card {
+    padding: 23px;
+  }
+
+  .design-details {
+    grid-template-columns: 1fr;
+  }
+
   .btn-outline {
     margin-left: 0;
     margin-top: 15px;
@@ -459,8 +551,9 @@ footer span {
   <ul>
     <li><a href="#about">About</a></li>
     <li><a href="#skills">Skills</a></li>
-    <li><a href="#projects">Projects</a></li>
     <li><a href="#leadership">Leadership</a></li>
+    <li><a href="#recognition">Recognition</a></li>
+    <li><a href="#projects">Projects</a></li>
     <li><a href="#journey">Journey</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
@@ -650,6 +743,90 @@ footer span {
 
 </section>
 
+<!-- REGISTERED DESIGN / INTELLECTUAL PROPERTY -->
+
+<section id="recognition" class="reveal">
+
+  <div class="section-tag">Intellectual Property · Recognition</div>
+
+  <h2 class="section-title">
+    Registered <span>Design</span>
+  </h2>
+
+  <p class="about-text">
+    A registered industrial design recorded by the
+    Patent Office, Government of India, in recognition
+    of a design developed collaboratively by the
+    named applicants.
+  </p>
+
+  <br>
+
+  <div class="card design-card">
+
+    <div class="design-authority">
+
+      <div class="design-authority-icon">
+        ★
+      </div>
+
+      <div class="design-authority-text">
+        <strong>THE PATENT OFFICE</strong><br>
+        Government of India
+      </div>
+
+    </div>
+
+    <div class="project-number">
+      CERTIFICATE OF REGISTRATION OF DESIGN
+    </div>
+
+    <h3>ORTHOTIC PASSIVE MOVEMENT UNIT</h3>
+
+    <p class="design-description">
+      Registered industrial design under the Designs Act,
+      2000 and the Designs Rules, 2001. B. Thimothi Paul
+      James is listed among the named design applicants
+      on the official registration certificate.
+    </p>
+
+    <div class="design-details">
+
+      <div class="design-detail">
+        <small>Design Registration Number</small>
+        <strong>455006-001</strong>
+      </div>
+
+      <div class="design-detail">
+        <small>Application Date</small>
+        <strong>11 April 2025</strong>
+      </div>
+
+      <div class="design-detail">
+        <small>Certificate Date</small>
+        <strong>25 July 2025</strong>
+      </div>
+
+      <div class="design-detail">
+        <small>Issuing Authority</small>
+        <strong>Patent Office, Government of India</strong>
+      </div>
+
+    </div>
+
+    <div class="status">
+      OFFICIALLY REGISTERED DESIGN
+    </div>
+
+    <p class="design-note">
+      Certificate of Registration of Design · Design No.
+      455006-001 · Named applicant: B. Thimothi Paul James.
+    </p>
+
+  </div>
+
+</section>
+
 <section id="projects" class="reveal">
 
   <div class="section-tag">Selected Work</div>
@@ -664,22 +841,26 @@ footer span {
 
       <div class="project-number">PROJECT 01 / TEAM ENGINEERING</div>
 
-      <h3>Student Go-Kart Engineering</h3>
+      <h3>Sowdambikaa V5 – Go-Kart</h3>
 
       <p>
-        A multidisciplinary student engineering project
-        involving vehicle design, engineering analysis,
-        component selection, fabrication, and system
-        integration.
+        A multidisciplinary student engineering initiative
+        focused on developing a go-kart through collaborative
+        design, engineering analysis, component selection,
+        fabrication, and system integration.
 
         <br><br>
 
-        My involvement in the Sowdambikaa V5 team has
-        provided exposure to collaborative engineering
-        and the development of a practical vehicle project.
+        <strong>My Role: Team Manager</strong>
+        <br><br>
+
+        Responsible for project-related financial coordination
+        and communication with college management alongside
+        the project coordinator, supporting the team's
+        overall project management activities.
       </p>
 
-      <div class="status">TEAM PROJECT</div>
+      <div class="status">TEAM MANAGEMENT & ENGINEERING PROJECT</div>
 
     </div>
 
