@@ -948,7 +948,39 @@ section {
   color: var(--muted);
   font-size: 13px;
 }
+/* SOCIAL MEDIA LINKS */
 
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 25px;
+  position: relative;
+  z-index: 2;
+}
+
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 17px;
+  border: 1px solid rgba(232,189,85,.4);
+  border-radius: 5px;
+  color: var(--gold);
+  background: rgba(232,189,85,.05);
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  transition: .3s;
+}
+
+.social-links a:hover {
+  color: white;
+  background: var(--red);
+  border-color: var(--red);
+  transform: translateY(-4px);
+  box-shadow: 0 0 20px rgba(255,37,77,.25);
+}
 /* CONTACT */
 
 .contact-section {
