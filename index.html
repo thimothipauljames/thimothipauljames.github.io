@@ -97,13 +97,38 @@ nav a:hover {
   color: var(--red);
 }
 
+/* HERO SECTION */
+
 .hero {
   min-height: 88vh;
   display: flex;
-  flex-direction: column;
-  justify-content: center;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
   padding: 80px 7%;
   position: relative;
+}
+
+.hero-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.hero-photo-wrap {
+  flex: 0 0 min(34%, 360px);
+}
+
+.hero-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center top;
+  border: 4px solid #FFFFFF;
+  outline: 2px solid var(--gold);
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0,0,0,.12);
 }
 
 .tag {
@@ -343,6 +368,8 @@ footer span {
   transform: translateY(0);
 }
 
+/* MOBILE RESPONSIVENESS */
+
 @media(max-width:700px) {
   header {
     padding: 15px 5%;
@@ -369,7 +396,19 @@ footer span {
 
   .hero {
     min-height: 78vh;
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 35px;
     padding: 65px 6%;
+  }
+
+  .hero-content {
+    width: 100%;
+  }
+
+  .hero-photo-wrap {
+    width: min(75%, 280px);
+    flex: none;
   }
 
   .hero h1 {
@@ -432,29 +471,39 @@ footer span {
 
 <div class="hero">
 
-  <div class="tag">
-    Mechanical Engineering · Innovation · Leadership
+  <div class="hero-content">
+
+    <div class="tag">
+      Mechanical Engineering · Innovation · Leadership
+    </div>
+
+    <div class="hero-line"></div>
+
+    <h1>Innovate.<br><span>Build. Lead.</span></h1>
+
+    <p>
+      I'm Thimothi Paul James — a third-year Mechanical
+      Engineering student driven by innovation, engineering
+      excellence, and leadership. I believe in transforming
+      ideas into meaningful solutions through technical
+      learning, teamwork, and purposeful action.
+    </p>
+
+    <div class="slogan">
+      INNOVATE. BUILD. LEAD.
+    </div>
+
+    <div>
+      <a href="#projects" class="btn">Explore My Projects ↗</a>
+      <a href="#about" class="btn-outline">Discover My Journey ↓</a>
+    </div>
+
   </div>
 
-  <div class="hero-line"></div>
-
-  <h1>Innovate.<br><span>Build. Lead.</span></h1>
-
-  <p>
-    I'm Thimothi Paul James — a third-year Mechanical
-    Engineering student driven by innovation, engineering
-    excellence, and leadership. I believe in transforming
-    ideas into meaningful solutions through technical
-    learning, teamwork, and purposeful action.
-  </p>
-
-  <div class="slogan">
-    INNOVATE. BUILD. LEAD.
-  </div>
-
-  <div>
-    <a href="#projects" class="btn">Explore My Projects ↗</a>
-    <a href="#about" class="btn-outline">Discover My Journey ↓</a>
+  <div class="hero-photo-wrap">
+    <img src="profile.webp.jpeg"
+         alt="Thimothi Paul James"
+         class="hero-photo">
   </div>
 
 </div>
